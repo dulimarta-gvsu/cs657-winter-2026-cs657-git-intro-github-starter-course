@@ -1,0 +1,3 @@
+I already knew quite a bit about git and GitHub from CIS 241, but I think I understand pull requests better than I used to. You're requesting to push from a local repository to a remote repository, but the wording is from the perspective of the remote repository. You are requesting to pull from the local repository.
+
+I still don't have a ton of experience actually working with multiple people in a repository so properly working with merge conflicts and pull requests is not my forte.
